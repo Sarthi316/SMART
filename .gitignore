@@ -1,0 +1,6 @@
+weights/
+outputs/
+code/lib/SMPLest-X/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
